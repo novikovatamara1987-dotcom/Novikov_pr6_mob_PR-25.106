@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Практикум Compose</string>
+    <string name="course_label">Jetpack Compose</string>
+    <string name="screen_title">Практикум состояния</string>
+    <string name="counter_title">Счётчик</string>
+    <string name="counter_action">Увеличить</string>
+    <string name="uppercase_control">Чётность заглавными</string>
+    <string name="even">чётное</string>
+    <string name="odd">нечётное</string>
+    <string name="input_title">Текст и подсказка</string>
+    <string name="input_label">Ваше имя</string>
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="details_control">Показать подсказку</string>
+    <string name="details">Измените имя, переключите оформление или нажмите на счётчик. Подсказка останется открытой при обновлении экрана.</string>
+    <string name="theme_title">Оформление</string>
+    <string name="light_theme">Светлая</string>
+    <string name="dark_theme">Тёмная</string>
+</resources>
